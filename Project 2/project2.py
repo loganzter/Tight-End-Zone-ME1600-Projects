@@ -1,17 +1,3 @@
-"""
-Project 2
-
-The wire starts at T1 and the liquid is at T0.
-The left end stays at T0. The right end and the sides are insulated.
-
-lambda_ = (k / (rho * cp)) * (ht / hx**2)
-lambda_ has to be less than 0.5 for this method to work.
-
-For the cooling question, run the program again with longer final times.
-The insulated end is the last part to cool. Exact T0 is approached over time,
-so state how close to T0 you consider cooled, such as within 1 K.
-"""
-
 import matplotlib.pyplot as plt #Lets us make the graph.
 import numpy as np #Lets us make arrays for the temperatures.
 from typing import Tuple #Lets us show the types of the values returned together.
