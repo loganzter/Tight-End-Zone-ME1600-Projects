@@ -137,6 +137,4 @@ T = answer[2] #Gets the calculated temperatures.
 
 saveSolution(L, k, cp, rho, T1, T0, ht, hx, Nx, Nt, T) #Saves the required text file.
 
-print("Temperature at the insulated end: {:.3f} K".format(T[Nx - 1, Nt - 1])) #Helps compare cooling over repeated runs.
-
 graphSolution(L, t_final, Nx, Nt, T) #Displays the required color map.
